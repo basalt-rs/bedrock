@@ -1,6 +1,6 @@
 use basalt_bedrock::{
-    integrations::{EventKind, Webhook},
     Config,
+    integrations::{EventKind, Webhook},
 };
 
 const FILE_MULTIPLE_COMPLEX: &str = include_str!("./events-multiple-complex.toml");
