@@ -129,6 +129,7 @@ dependencies = [
  "evalexpr",
  "humantime",
  "lazy_static",
+ "log",
  "miette",
  "phf 0.11.3",
  "pulldown-cmark",
